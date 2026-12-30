@@ -1,12 +1,12 @@
 # Redjinni
 
-> Redjinni is an AI order agent for all kinds of retail in India, by Redjinni Private Limited (started 2014). The customer names the product by speaking in Hindi, English or Hinglish; Redjinni reads the basket back for confirmation and saves an order list the shop can bill.
+> Redjinni is an AI order agent for all kinds of retail in India, by Redjinni Industries Private Limited (started 2014). The customer names the product by speaking in Hindi, English or Hinglish; Redjinni reads the basket back for confirmation and saves an order list the shop can bill.
 
 ## Key facts
 - Who it is for: all kinds of retail — electronics, mobile, grocery, pharmacy, fashion, furniture, jewellery, restaurants and other shops that take spoken orders. Electronics showroom is only an example.
 - How it works: shop loads catalogue once (brand, model, size, capacity, price); customer talks the order; Redjinni builds the basket, asks for missing details, reads it back, saves name/phone and delivery, installation or pickup
 - Languages: Hindi, English, Hinglish, including spoken corrections
-- Price: ₹9,999 + GST for 400 minutes (list price ₹19,999)
+- Price: Redjinni Pack worth ₹9,999 free; first month ₹999 for 400 minutes (regular ₹1,399); pay per use thereafter
 - Contact: contact@redjinni.com, support@redjinni.com
 - Tagline: The customer names the product. Redjinni writes the order.
 
