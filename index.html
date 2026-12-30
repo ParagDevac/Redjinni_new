@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Tag Manager -->
+<script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KNX7G2K');</script>
+<!-- End Google Tag Manager -->
+<link rel="icon" type="image/png" href="redjinni_logo.png">
+<link rel="shortcut icon" type="image/png" href="redjinni_logo.png">
+<link rel="apple-touch-icon" href="redjinni_logo.png">
+<meta name="business-profile-verification" content="D1mK-RVeWIB3KMHRsoIgZfHwstyey46SPfnp-m2HEpM">
+<title>Redjinni · Order agent for electronic shops</title>
+<meta name="description" content="The customer names the product. Redjinni writes the order. Spoken order agent for electronic shops — ₹9,999 + GST with 400 minutes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --red:#c8102e; --red-d:#9e0d24; --blue:#2e57a8; --blue-l:#5b8def;
+    --ink:#0e1630; --ink-2:#3a4560; --muted:#6b7590; --line:#e4e8f1;
+    --bg:#ffffff; --bg-2:#f5f7fb; --navy:#0a1024; --navy-2:#111a38;
+    --green:#16a34a; --radius:18px;
+    --shadow:0 10px 30px rgba(14,22,48,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  img,video{max-width:100%;display:block}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+  .table-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:var(--radius)}
+  h1,h2,h3{line-height:1.15;letter-spacing:-.02em}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+  .eyebrow::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:700;font-size:.98rem;border:2px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;white-space:nowrap}
+  .btn-red{background:var(--red);color:#fff;box-shadow:0 8px 24px rgba(200,16,46,.3)}
+  .btn-red:hover{background:var(--red-d);transform:translateY(-1px)}
+  .btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .btn-line{border-color:var(--line);color:var(--ink);background:#fff}
+  .btn-line:hover{border-color:var(--ink)}
+  .btn:focus-visible{outline:3px solid rgba(46,87,168,.35);outline-offset:2px}
+
+  /* NAV */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(14,22,48,.03)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+  .brand{display:flex;align-items:center;line-height:0;flex:none}
+  .logo-frame{position:relative;display:block;width:112px;height:58px;overflow:hidden;flex:none;background:#fff}
+  .logo-frame img{position:absolute;width:140.8%;height:147.69%;max-width:none;left:-20%;top:-17.31%}
+  .foot .logo-frame{width:192px;height:100px;border-radius:16px}
+  .nav-links{display:flex;gap:30px;font-weight:600;font-size:.95rem;color:var(--ink-2)}
+  .nav-links a:hover,.nav-links a.active{color:var(--red)}
+  .nav-actions{display:flex;align-items:center;gap:10px;flex:none}
+  .nav .btn,.nav-actions .btn{padding:10px 18px;font-size:.9rem}
+  .nav-actions .btn-line{background:#fff}
+  .burger{display:none;background:none;border:0;cursor:pointer;padding:8px;flex:none}
+  .burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;border-radius:2px}
+
+  /* VIEWS */
+  .view{display:none;animation:fade .45s ease}
+  .view.show{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+  /* HERO */
+  .hero{background:radial-gradient(1200px 600px at 75% 10%,#1d3270 0%,transparent 60%),radial-gradient(800px 500px at 0% 100%,#3a0d1c 0%,transparent 60%),var(--navy);color:#fff;padding:70px 0 90px;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+  .hero .eyebrow{color:#ff6b81}
+  .hero h1{font-size:clamp(2.2rem,4.4vw,3.6rem);font-weight:800;margin:18px 0 16px}
+  .hero h1 em{font-style:normal;background:linear-gradient(90deg,#ff5a72,#8fb2ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero .lead{font-size:1.2rem;color:#c9d3ee;font-weight:600;margin-bottom:14px}
+  .hero p.body{color:#a9b4d0;font-size:1rem;margin-bottom:26px}
+  .price-chip{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-bottom:28px}
+  .tag-off{background:var(--red);color:#fff;font-weight:800;font-size:.8rem;padding:6px 12px;border-radius:999px}
+  .strike{text-decoration:line-through;color:#8590ad;font-weight:600}
+  .now{font-size:1.7rem;font-weight:800}
+  .now small{font-size:.9rem;color:#a9b4d0;font-weight:600}
+  .mins{border:1px solid rgba(255,255,255,.2);padding:6px 12px;border-radius:999px;font-size:.85rem;font-weight:600;color:#dbe4ff}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .video-shell{position:relative;border-radius:22px;padding:8px;background:linear-gradient(135deg,rgba(255,90,114,.6),rgba(91,141,239,.6));box-shadow:0 30px 80px rgba(0,0,0,.5)}
+  .video-shell video{width:100%;aspect-ratio:16/9;border-radius:16px;background:#000;object-fit:cover}
+  .v-ctrl{position:absolute;right:20px;bottom:20px;display:flex;gap:8px}
+  .v-ctrl button{width:42px;height:42px;border-radius:50%;border:0;background:rgba(10,16,36,.75);color:#fff;cursor:pointer;display:grid;place-items:center;backdrop-filter:blur(6px)}
+  .v-ctrl button:hover{background:var(--red)}
+  .v-ctrl svg{width:18px;height:18px;fill:currentColor}
+
+  /* SECTIONS */
+  section.block{padding:90px 0}
+  section.alt{background:var(--bg-2)}
+  .sec-head{max-width:720px;margin-bottom:44px}
+  .sec-head h2{font-size:clamp(1.8rem,3.2vw,2.6rem);font-weight:800;margin:12px 0 14px}
+  .sec-head p{color:var(--ink-2);font-size:1.05rem}
+
+  /* CHAT */
+  .talk-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:start}
+  .chat{background:var(--navy);border-radius:24px;padding:26px;color:#fff;box-shadow:var(--shadow)}
+  .chat-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.1)}
+  .chat-top b{font-size:1rem}
+  .live{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;color:#7ee2a8}
+  .live::before{content:"";width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulse 1.6s infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+  .msg{max-width:86%;margin:12px 0;opacity:0;transform:translateY(8px);transition:.5s}
+  .msg.in{opacity:1;transform:none}
+  .msg .who{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px;color:#8f9bbd}
+  .msg .b{padding:13px 16px;border-radius:16px;font-size:.96rem}
+  .msg.cust{margin-left:auto}
+  .msg.cust .who{text-align:right}
+  .msg.cust .b{background:var(--blue);border-bottom-right-radius:4px}
+  .msg.bot .b{background:#1c2546;border:1px solid #2b3766;border-bottom-left-radius:4px}
+  .msg.bot .who{color:#ff7d90}
+  .order-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:var(--shadow)}
+  .oc-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+  .ok{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-weight:800}
+  .ok i{width:26px;height:26px;border-radius:50%;background:var(--green);display:grid;place-items:center}
+  .ok i svg{width:14px;height:14px;fill:none;stroke:#fff;stroke-width:3}
+  .pill{background:#e9f8ef;color:var(--green);font-size:.78rem;font-weight:700;padding:5px 11px;border-radius:999px}
+  .line-item{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px dashed var(--line);font-weight:600}
+  .line-item span:last-child{color:var(--muted)}
+  .oc-foot{margin-top:14px;font-size:.92rem;color:var(--ink-2);background:var(--bg-2);padding:12px 14px;border-radius:12px}
+
+  /* STATS */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .stat b{display:block;font-size:1.8rem;font-weight:800;color:var(--red)}
+  .stat p{color:var(--ink-2);font-size:.95rem}
+
+  /* POINT CARDS */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px 60px;transition:.25s;cursor:pointer;overflow:hidden}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(14,22,48,.1);border-color:#cfd7ea}
+  .card .num{font-size:.8rem;font-weight:800;color:var(--muted);letter-spacing:.1em}
+  .card .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;margin:14px 0 16px;background:linear-gradient(135deg,#ffe4e8,#e3ebff)}
+  .card .ic svg{width:24px;height:24px;stroke:var(--red);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{font-size:1.18rem;font-weight:800;margin-bottom:8px}
+  .card p{color:var(--ink-2);font-size:.95rem}
+  .card .go{position:absolute;left:24px;bottom:20px;font-weight:700;font-size:.9rem;color:var(--red);display:flex;align-items:center;gap:6px}
+  .card:hover .go{gap:12px}
+  .card .go,.card .go *{transition:.2s}
+
+  /* PAGE VIEW */
+  .page-hero{background:var(--navy);color:#fff;padding:60px 0 56px}
+  .crumb{display:inline-flex;align-items:center;gap:8px;color:#a9b4d0;font-weight:600;font-size:.92rem;margin-bottom:22px}
+  .crumb:hover{color:#fff}
+  .page-hero .eyebrow{color:#ff6b81}
+  .page-hero h1{font-size:clamp(2rem,4vw,3.1rem);font-weight:800;margin:14px 0 14px;max-width:860px}
+  .page-hero p{color:#c3cce6;font-size:1.1rem;max-width:780px}
+  .page-body{padding:64px 0 30px}
+  .prose{max-width:780px;color:var(--ink-2);font-size:1.06rem}
+  .prose p{margin-bottom:18px}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:34px 0}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin:34px 0}
+  .tile{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .tile h3{font-size:1.1rem;font-weight:800;margin-bottom:8px}
+  .tile p{color:var(--ink-2);font-size:.96rem}
+  .tile.red{border-top:4px solid var(--red)}
+  .tile.blue{border-top:4px solid var(--blue)}
+  .steps{counter-reset:s;display:grid;gap:16px;margin:34px 0;max-width:860px}
+  .step{display:grid;grid-template-columns:64px 1fr;gap:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .step .n{width:52px;height:52px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;font-size:1.3rem;display:grid;place-items:center}
+  .step h3{font-size:1.1rem;font-weight:800;margin-bottom:6px}
+  .step p{color:var(--ink-2)}
+  .quotes{display:grid;gap:12px;margin:24px 0}
+  .quote{background:#fff;border-left:4px solid var(--blue);padding:14px 18px;border-radius:10px;font-weight:600;box-shadow:0 2px 10px rgba(14,22,48,.04)}
+  table.t{width:100%;min-width:520px;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:20px 0}
+  table.t th,table.t td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);font-size:.96rem}
+  table.t th{background:var(--bg-2);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+  table.t td:first-child{color:var(--muted)}
+  table.t tr:last-child td{border-bottom:0}
+  .callout{background:linear-gradient(135deg,#fff1f3,#eef3ff);border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;margin:30px 0;max-width:860px}
+  .callout h3{font-weight:800;margin-bottom:8px}
+  .callout p{color:var(--ink-2);margin-bottom:10px}
+  .ticks{list-style:none;display:grid;gap:12px;margin:18px 0}
+  .ticks li{display:flex;gap:12px;align-items:flex-start;color:var(--ink-2)}
+  .ticks li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:#e9f8ef;color:var(--green);font-weight:800;font-size:.8rem;display:grid;place-items:center;margin-top:2px}
+  .page-nav{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding:30px 0 70px;margin-top:40px}
+  .page-nav a{flex:1;border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px;transition:.2s}
+  .page-nav a:hover{border-color:var(--red)}
+  .page-nav small{display:block;color:var(--muted);font-weight:600;font-size:.8rem;margin-bottom:4px}
+  .page-nav b{font-weight:800}
+  .page-nav a.next{text-align:right}
+
+  /* PRICING */
+  .price-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:30px;align-items:start}
+  .price-card{background:var(--navy);color:#fff;border-radius:26px;padding:34px;position:relative;overflow:hidden}
+  .price-card::after{content:"";position:absolute;right:-80px;top:-80px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(200,16,46,.5),transparent 70%)}
+  .price-card .tag-off{position:absolute;right:26px;top:26px}
+  .price-card h3{font-size:1.35rem;font-weight:800}
+  .price-card .sub{color:#a9b4d0;margin-bottom:20px}
+  .big{font-size:3.2rem;font-weight:800;line-height:1}
+  .big small{font-size:1rem;color:#a9b4d0;font-weight:600}
+  .price-card .ticks li{color:#d4dcf2}
+  .price-card .ticks li::before{background:rgba(34,197,94,.18);color:#4ade80}
+  .min-box{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+  .min-box div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+  .min-box b{font-size:1.5rem;font-weight:800;color:var(--blue);display:block}
+  .min-box span{font-size:.85rem;color:var(--ink-2)}
+  form.buy{background:#fff;border:1px solid var(--line);border-radius:26px;padding:30px;box-shadow:var(--shadow)}
+  form.buy h3{font-size:1.3rem;font-weight:800;margin-bottom:4px}
+  form.buy .hint{color:var(--muted);font-size:.92rem;margin-bottom:20px}
+  .f-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .f{display:flex;flex-direction:column;gap:6px}
+  .f.full{grid-column:1/-1}
+  .f label{font-size:.82rem;font-weight:700;color:var(--ink-2)}
+  .f input{width:100%;font-family:inherit;font-size:1rem;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;outline:none;transition:.2s}
+  .f input:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(46,87,168,.12)}
+  .coupons{margin:20px 0 10px}
+  .coupons .lbl{display:flex;justify-content:space-between;font-size:.85rem;font-weight:700;color:var(--ink-2);margin-bottom:8px}
+  .coupons .lbl a{color:var(--blue);cursor:pointer}
+  .coupon{display:flex;justify-content:space-between;align-items:center;border:1.5px dashed #f3a3b0;background:#fff6f7;border-radius:12px;padding:12px 14px;margin-bottom:10px}
+  .coupon b{font-family:ui-monospace,monospace;color:var(--red);letter-spacing:.05em}
+  .coupon span{font-size:.85rem;color:var(--ink-2)}
+  .coupon button{font-family:inherit;font-weight:700;font-size:.85rem;border:0;background:var(--red);color:#fff;padding:7px 14px;border-radius:999px;cursor:pointer}
+  .apply{display:flex;gap:10px}
+  .apply input{flex:1;min-width:0;width:100%;font-family:inherit;font-size:1rem;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;text-transform:uppercase;outline:none}
+  .apply button{font-family:inherit;font-weight:700;border:0;background:var(--ink);color:#fff;padding:0 22px;border-radius:12px;cursor:pointer}
+  .msg-line{font-size:.88rem;font-weight:600;margin-top:8px;min-height:20px}
+  .msg-line.good{color:var(--green)} .msg-line.bad{color:var(--red)}
+  .total{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:var(--bg-2);border-radius:14px;padding:16px 18px;margin:16px 0}
+  .total b{font-size:1.5rem;font-weight:800}
+  .total s{color:var(--muted);margin-right:8px;font-weight:600}
+  form.buy .btn{width:100%;justify-content:center}
+  .or{text-align:center;color:var(--muted);font-size:.92rem;margin-top:14px}
+  .or a{color:var(--blue);font-weight:700}
+  .success{display:none;text-align:center;padding:30px 10px}
+  .success .ok{justify-content:center;font-size:1.3rem;margin-bottom:10px}
+
+  /* FAQ */
+  .faq{max-width:860px;margin-top:20px}
+  details{border:1px solid var(--line);border-radius:14px;margin-bottom:12px;background:#fff;overflow:hidden}
+  summary{list-style:none;cursor:pointer;padding:18px 22px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.4rem;color:var(--red);transition:.2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{padding:0 22px 20px;color:var(--ink-2)}
+
+  /* CTA BAND + FOOTER */
+  .band{background:linear-gradient(120deg,var(--red-d),var(--red) 40%,#3b4fb0);color:#fff;border-radius:28px;padding:50px;display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .band h2{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:800;max-width:640px}
+  .band p{color:#ffe1e6;margin-top:8px}
+  .band-actions{display:flex;flex-wrap:wrap;gap:10px}
+  .band .btn{background:#fff;color:var(--red)}
+  .band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+  .band .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  footer{background:var(--navy);color:#a9b4d0;padding:50px 0 30px;margin-top:0}
+  .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:30px;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.08)}
+  .foot .brand{color:#fff}
+  .foot a{display:block;margin:6px 0}
+  .foot a:hover{color:#fff}
+  .copy{padding-top:22px;font-size:.88rem}
+
+
+  /* FULL-SCREEN VIDEO */
+  .fullvid{position:relative;height:calc(100vh - 72px);height:calc(100svh - 72px);min-height:420px;background:#000;overflow:hidden}
+  .fullvid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .fv-shade{position:absolute;inset:auto 0 0 0;height:140px;background:linear-gradient(transparent,rgba(10,16,36,.62));pointer-events:none}
+  .fv-cta{position:absolute;right:32px;bottom:34px;display:flex;align-items:center;gap:10px}
+  .fv-cta .btn-ghost{background:rgba(10,16,36,.45);backdrop-filter:blur(8px)}
+  .fullvid .v-ctrl{position:absolute;right:32px;top:24px;bottom:auto;display:flex;gap:8px}
+  .scroll-cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:30px;height:48px;border:2px solid rgba(255,255,255,.8);border-radius:20px}
+  .scroll-cue span{position:absolute;left:50%;top:9px;width:4px;height:9px;margin-left:-2px;background:#fff;border-radius:2px;animation:cue 1.6s infinite}
+  @keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(16px)}}
+  .hero-inner{max-width:900px;text-align:center}
+  .hero-inner .price-chip,.hero-inner .cta-row{justify-content:center}
+  .hero-inner .eyebrow::before{display:none}
+  @media (max-width:960px){
+    .fullvid{height:calc(100svh - 68px);min-height:360px}
+    .fv-cta{right:20px;bottom:22px}
+    .fullvid .v-ctrl{right:20px;top:16px}
+  }
+  @media (max-width:640px){
+    .fullvid{height:auto;aspect-ratio:16/9;min-height:0}
+    .scroll-cue{display:none}
+    .fv-cta{left:12px;right:12px;bottom:12px;justify-content:flex-start;flex-wrap:wrap}
+    .fv-cta .btn{padding:8px 14px;font-size:.82rem}
+    .fullvid .v-ctrl{right:12px;top:12px;bottom:auto}
+    .fullvid .v-ctrl button{width:36px;height:36px}
+  }
+
+
+  /* ACCORDION */
+  .accs{display:grid;gap:14px}
+  details.acc{border:1px solid var(--line);border-radius:20px;background:#fff;margin:0;transition:box-shadow .2s,border-color .2s;scroll-margin-top:90px}
+  details.acc[open]{box-shadow:0 16px 40px rgba(14,22,48,.08);border-color:#d4dbec}
+  details.acc>summary{padding:22px 26px;display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center}
+  details.acc>summary::after{display:none}
+  .acc-n{font-weight:800;font-size:.9rem;color:#fff;background:var(--red);width:44px;height:44px;border-radius:14px;display:grid;place-items:center}
+  details.acc:not([open]) .acc-n{background:#ffe9ec;color:var(--red)}
+  .acc-t{min-width:0}
+  .acc-t b{display:block;font-size:1.15rem;font-weight:800}
+  .acc-t small{display:block;color:var(--muted);font-weight:500;font-size:.93rem;margin-top:2px}
+  .acc-i{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--line);position:relative;flex:none;transition:.25s}
+  .acc-i::before,.acc-i::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;background:var(--ink);transform:translate(-50%,-50%);border-radius:2px;transition:.25s}
+  .acc-i::after{transform:translate(-50%,-50%) rotate(90deg)}
+  details.acc[open] .acc-i{background:var(--ink);border-color:var(--ink)}
+  details.acc[open] .acc-i::before,details.acc[open] .acc-i::after{background:#fff}
+  details.acc[open] .acc-i::after{transform:translate(-50%,-50%) rotate(0)}
+  .acc-body{padding:4px 26px 30px 90px;animation:fade .35s ease}
+  .acc-body .grid-3,.acc-body .grid-2{margin:20px 0}
+  .acc-body .steps,.acc-body .callout{margin:20px 0}
+  .acc-lead{color:var(--ink-2);font-size:1.03rem;max-width:860px;margin-bottom:12px}
+  .intro-in .eyebrow{margin-bottom:6px}
+  .big-h{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:800;margin:6px 0 12px}
+  .big-h em{font-style:normal;color:var(--red)}
+  .intro-in .lead{font-weight:700;color:var(--ink);margin-bottom:10px}
+  .intro-in .body{color:var(--ink-2);margin-bottom:20px;max-width:860px}
+  .intro-in .strike{color:var(--muted)}
+  .intro-in .mins{border-color:var(--line);color:var(--ink-2)}
+  .acc-body .faq{margin-top:6px}
+  .acc-body .faq details{margin-bottom:10px}
+  @media (max-width:640px){
+    details.acc>summary{padding:16px;gap:12px;grid-template-columns:auto 1fr auto}
+    .acc-n{width:38px;height:38px;border-radius:12px}
+    .acc-t b{font-size:1.02rem}
+    .acc-t small{font-size:.86rem}
+    .acc-body{padding:0 16px 22px}
+    .acc-i{width:32px;height:32px}
+  }
+
+  /* RESPONSIVE */
+  @media (max-width:1100px){
+    .nav-links{gap:18px;font-size:.9rem}
+  }
+  @media (max-width:960px){
+    .hero-grid,.talk-grid,.price-grid{grid-template-columns:1fr}
+    .cards,.grid-3{grid-template-columns:1fr 1fr}
+    .nav{height:68px;gap:10px}
+    header .wrap{width:min(1180px,96vw)}
+    .logo-frame{width:96px;height:50px}
+    .nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--line);box-shadow:0 16px 30px rgba(14,22,48,.08)}
+    .nav-links.open{display:flex}
+    .nav-links a{padding:16px 4vw;border-top:1px solid var(--line)}
+    .nav-actions{display:flex;margin-left:auto}
+    .nav .btn,.nav-actions .btn{display:inline-flex;padding:8px 14px;font-size:.84rem}
+    .burger{display:block}
+    .price-card,.buy,.chat,.order-card{padding:22px}
+    .oc-head,.chat-top{flex-wrap:wrap;gap:10px}
+  }
+  @media (max-width:760px){
+    .grid-2,.stats,.min-box{grid-template-columns:1fr}
+    .step{grid-template-columns:48px 1fr;padding:18px}
+    .step .n{width:44px;height:44px;font-size:1.1rem}
+    .apply{flex-wrap:wrap}
+    .apply button{width:100%;padding:12px 18px}
+    .coupon{flex-wrap:wrap;gap:10px}
+    .foot{flex-direction:column}
+    .foot .logo-frame{width:150px;height:78px}
+  }
+  @media (max-width:640px){
+    .wrap{width:min(1180px,96vw)}
+    .cards,.grid-3,.grid-2,.stats,.min-box,.f-grid{grid-template-columns:1fr}
+    section.block{padding:44px 0}
+    .sec-head{margin-bottom:22px}
+    .band{padding:28px 20px;border-radius:22px}
+    .band-actions,.band-actions .btn{width:100%}
+    .page-nav{flex-direction:column}
+    table.t{min-width:480px}
+    table.t th,table.t td{padding:12px 12px;font-size:.88rem}
+    .price-grid{gap:16px}
+    .price-card{padding:20px 16px}
+    .price-card h3{padding-right:88px}
+    .price-card .tag-off{right:16px;top:16px}
+    .big{font-size:2.5rem}
+    .acc-body{padding:0 10px 16px}
+    form.buy{padding:16px 14px;border-radius:18px}
+    form.buy h3{font-size:1.22rem}
+    form.buy .hint{margin-bottom:14px}
+    .f-grid{gap:12px}
+    .f input,.apply input{padding:12px;font-size:16px}
+    .coupons{margin:14px 0 8px}
+    .coupon{padding:10px 12px}
+    .total{padding:12px 14px}
+    .chat,.order-card{padding:16px}
+    .msg{max-width:100%}
+    .cta-row .btn{width:100%}
+    .now{font-size:1.45rem}
+    .callout{padding:16px}
+    .tile,.stat{padding:16px}
+    footer{padding:36px 0 24px}
+  }
+  @media (max-width:480px){
+    .wrap{width:calc(100% - 16px)}
+    .nav{gap:8px}
+    .logo-frame{width:92px;height:48px}
+    .nav-actions{gap:6px}
+    .nav .btn,.nav-actions .btn{padding:8px 12px;font-size:.8rem}
+    .fv-cta .btn{flex:1}
+    details.acc{border-radius:16px}
+    details.acc>summary{padding:14px 12px;gap:10px}
+    .acc-body{padding:0 8px 14px}
+    form.buy{padding:14px 12px;border-radius:16px}
+    .price-chip{gap:10px}
+  }
+  @media (max-width:360px){
+    .logo-frame{width:78px;height:42px}
+    .nav .btn,.nav-actions .btn{padding:7px 10px;font-size:.76rem}
+  }
+
+  /* Red & white premium theme (approved 2026-12-30) */
+  :root{--blue:#c8102e;--blue-l:#e63950;--navy:#7a0a1e;--navy-2:#9e0d24;--bg-2:#fff5f6;--line:#f0d9de}
+  .hero{background:radial-gradient(1000px 520px at 80% 0%,#ffe3e8 0%,transparent 55%),linear-gradient(180deg,#ffffff,#fff5f6);color:var(--ink)}
+  .hero .eyebrow{color:var(--red)}
+  .hero h1 em{background:linear-gradient(90deg,#c8102e,#e63950);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero .lead{color:#7a0a1e}
+  .hero p.body{color:var(--ink-2)}
+  .hero .strike{color:#8a7a7e}
+  .hero .now small{color:var(--muted)}
+  .hero .mins{border-color:#f0c4cc;color:#7a0a1e;background:#fff}
+  .hero .btn-ghost{border-color:#e8b7bf;color:var(--red);background:#fff}
+  .hero .btn-ghost:hover{background:#fff0f2}
+  .video-shell{background:linear-gradient(135deg,#c8102e,#ff8fa0);box-shadow:0 30px 70px rgba(200,16,46,.22)}
+  .page-hero{background:linear-gradient(180deg,#ffffff,#fff5f6);color:var(--ink)}
+  .page-hero .eyebrow{color:var(--red)}
+  .page-hero p{color:var(--ink-2)}
+  .crumb{color:var(--red)} .crumb:hover{color:#7a0a1e}
+  footer{background:#7a0a1e;color:#ffd9df}
+  .foot a:hover{color:#fff}
+  .chat{background:#7a0a1e}
+  .msg.cust .b{background:var(--red)}
+  .msg.bot .b{background:#8f1026;border-color:#a81a32}
+  .price-card{background:#7a0a1e}
+  .callout{background:linear-gradient(135deg,#fff1f3,#ffffff)}
+  .card .ic{background:linear-gradient(135deg,#ffe4e8,#fff5f6)}
+</style>
+</head>
+<body id="top">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KNX7G2K" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Redjinni"><span class="logo-frame"><img src="redjinni_logo.png" alt="Redjinni"></span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="how-it-works.html">How it works</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="privacy.html">Privacy Policy</a>
+      <a href="#sec-store-talk" data-open="store-talk">Store talk</a>
+      <a href="#sec-what-you-get" data-open="what-you-get">What you get</a>
+      <a href="#sec-pricing" data-open="pricing">Pricing</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="https://richasales.com/login?tab=login" class="btn btn-line">Login</a>
+      <a href="https://richasales.com/redjinni.html#enquire" class="btn btn-red">Signup</a>
+    </div>
+    <button class="burger" aria-label="Menu" aria-expanded="false" onclick="const n=document.getElementById('navLinks');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="fullvid">
+    <!-- Keep redjinni_ai_shopping_video.mp4 in the same folder as this HTML file -->
+    <video id="heroVideo" src="redjinni_ai_shopping_video.mp4" autoplay muted loop playsinline preload="auto"></video>
+    <div class="fv-shade"></div>
+    <div class="fv-cta">
+      <a href="https://richasales.com/login?tab=login" class="btn btn-ghost">Login</a>
+      <a href="https://richasales.com/redjinni.html#enquire" class="btn btn-red">Signup</a>
+    </div>
+    <div class="v-ctrl">
+      <button id="vPlay" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
+      <button id="vFull" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"/></svg></button>
+    </div>
+    <a href="#sections" class="scroll-cue" onclick="event.preventDefault();document.getElementById('sections').scrollIntoView({behavior:'smooth'})" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  
+<section class="block alt" id="sections">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Redjinni order agent</span><h2>Everything you need to know</h2><p>Open any section below.</p></div>
+    <div class="accs">
+<details class="acc" id="sec-intro" open>
+  <summary><span class="acc-n">01</span><span class="acc-t"><b>Order agent for electronic shops</b><small>The customer names the product. Redjinni writes the order.</small></span><span class="acc-i"></span></summary>
+  <div class="acc-body"><div class="intro-in"><span class="eyebrow">Order agent for electronic shops</span>
+      <h2 class="big-h">The customer names the product. <em>Redjinni writes the order.</em></h2>
+      <p class="lead">“55 inch smart TV, 1.5 ton 5 star AC” — heard, read back, saved.</p>
+      <p class="body">An electronics shop is a full floor: televisions, air conditioners, refrigerators, mobiles, laptops, and the small things on the counter. People do not fill a form. They say it while a floor executive is already in a demo. Redjinni stays on that conversation, hears the model and the size, reads the basket back, and saves an order the shop can bill.</p>
+      <div class="price-chip">
+        <span class="tag-off">50% off</span>
+        <span class="strike">₹19,999</span>
+        <span class="now">₹9,999 <small>+ GST</small></span>
+        <span class="mins">400 minutes</span>
+      </div>
+      <div class="cta-row">
+        <a href="#sec-pricing" data-open="pricing" class="btn btn-red">Start with this pack →</a>
+        <a href="#sec-sample" data-open="sample" class="btn btn-line">▶ Hear a sample order</a>
+      </div>
+    </div></div>
+</details>
+<details class="acc" id="sec-sample">
+  <summary><span class="acc-n">02</span><span class="acc-t"><b>Hear a sample order</b><small>Hindi, English and the half-and-half line in between — with a read-back before billing.</small></span><span class="acc-i"></span></summary>
+  <div class="acc-body"><div class="talk-grid">
+        <div class="chat" id="chat">
+          <div class="chat-top"><b>Order agent</b><span class="live">Live</span></div>
+          <div class="msg cust"><div class="who">Customer</div><div class="b">Bhaiya, 55 inch 4K smart TV chahiye, aur 1.5 ton 5 star split AC. Ghar pe installation ke saath bhej dena.</div></div>
+          <div class="msg bot"><div class="who">Redjinni</div><div class="b">Ji. 55 inch 4K smart TV, 1 piece. 1.5 ton 5 star split AC, 1 piece, installation ke saath. Naam, phone, aur address bata dijiye.</div></div>
+          <div class="msg cust"><div class="who">Customer</div><div class="b">Amit Shah. Andheri West. AC 1.5 ton nahi — 1 ton kar do. Aur ek soundbar bhi add karo.</div></div>
+          <div class="msg bot"><div class="who">Redjinni</div><div class="b">Update ho gaya. 55 inch 4K smart TV, 1 ton 5 star split AC, soundbar. Amit Shah, Andheri West. Delivery and installation. Order confirm?</div></div>
+        </div>
+        <div class="order-card">
+          <div class="oc-head">
+            <span class="ok"><i><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></i>Order saved</span>
+            <span class="pill">Ready to bill</span>
+          </div>
+          <div class="line-item"><span>55 inch 4K smart TV</span><span>× 1</span></div>
+          <div class="line-item"><span>1 ton 5 star split AC</span><span>× 1</span></div>
+          <div class="line-item"><span>Soundbar</span><span>× 1</span></div>
+          <div class="oc-foot">Amit Shah · Andheri West · Delivery and installation</div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>₹9,999</b><p>One-time pack price, plus GST. Listed at ₹19,999 — 50% off.</p></div>
+        <div class="stat"><b>400 min</b><p>400 minutes on this pack for order conversations.</p></div>
+        <div class="stat"><b>Spoken orders</b><p>Model, size, brand, and delivery — captured from the talk.</p></div>
+      </div>
+    </div>
+</details>
+<details class="acc" id="sec-why">
+  <summary><span class="acc-n">03</span><span class="acc-t"><b>Why the store misses orders</b><small>The floor is already in a demo when the order arrives.</small></span><span class="acc-i"></span></summary>
+  <div class="acc-body">
+    <div class="prose"><p>An electronics shop does not lose orders because the products are hard to find. It loses them because the order arrives as speech, in the middle of a demonstration. One executive is on the TV wall, one is opening a refrigerator door, and the list is “55 inch, 1.5 ton, front load, wireless earphone” — said once, fast, with a size and a brand the customer half remembers.</p></div>
+    <div class="grid-3">
+      <div class="tile red"><h3>The call waits</h3><p>If nobody can leave the demo, the customer calls the next store. The model was chosen. The sale was not written.</p></div>
+      <div class="tile red"><h3>The note is wrong</h3><p>55 inch becomes 43, 5 star becomes 3 star, and a 1.5 ton AC goes out as 1 ton. The customer argues at delivery.</p></div>
+      <div class="tile red"><h3>The name is casual</h3><p>Customers do not read the SKU. They say smart TV, inverter AC, double door, front load, iPhone jaisa, boAt wala — the words the floor already hears.</p></div>
+    </div>
+    </div>
+</details>
+<details class="acc" id="sec-how">
+  <summary><span class="acc-n">04</span><span class="acc-t"><b>What Redjinni is</b><small>An order agent for the electronics shop floor, not a menu the customer has to learn.</small></span><span class="acc-i"></span></summary>
+  <div class="acc-body">
+    <div class="prose">
+      <p>Redjinni is the order side of an electronics shop. You teach it the catalogue the floor actually sells — brand, model, size, capacity, and price. After that, a customer can talk the way they already talk between the TV wall and the appliance aisle. The agent’s job is to turn that talk into one clear order: the right product, the right size, the right person, and a confirmation before anything is billed.</p>
+      <p>It is built for the sentence a store hears all day. Not “please select SKU 104”. The sentence is closer to “55 inch smart TV, 1.5 ton 5 star AC, ghar pe install karke bhej dena”. Redjinni holds that sentence, asks what is missing, accepts a change (“1 ton kar do”), and only then marks the order ready.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><h3>You put the store catalogue in once</h3><p>Televisions by inch, air conditioners by ton and star rating, refrigerators by litre, washing machines by load, mobiles, laptops, audio, kitchen appliances, and accessories — with the unit the floor uses: piece, set, or pack.</p></div></div>
+      <div class="step"><div class="n">2</div><div><h3>The customer talks the order</h3><p>They can name several products in one breath, mix Hindi and English, and use the floor’s name for a product. The agent listens for the item, the size, and the brand together.</p></div></div>
+      <div class="step"><div class="n">3</div><div><h3>Redjinni reads the basket back</h3><p>Before anything is saved as final, the agent repeats product, size, and quantity. A wrong inch or a wrong ton is caught while the customer is still on the line.</p></div></div>
+      <div class="step"><div class="n">4</div><div><h3>Name, phone, and where it goes</h3><p>Home delivery with installation, or store pickup. If the customer only named the products, the agent asks for the rest instead of guessing.</p></div></div>
+      <div class="step"><div class="n">5</div><div><h3>The order is a list the store can bill</h3><p>Each line has a product, a size, and a quantity. The floor bills and dispatches from that list. The talk stays attached, so a dispute can be checked against what was confirmed.</p></div></div>
+    </div>
+    <p class="acc-lead" style="margin-top:8px"><a href="how-it-works.html" style="color:var(--red);font-weight:800">The full walkthrough — one spoken list, turn by turn →</a></p>
+    </div>
+</details>
+<details class="acc" id="sec-order-kind">
+  <summary><span class="acc-n">05</span><span class="acc-t"><b>The kind of order this is for</b><small>“55 inch smart TV. 1.5 ton 5 star AC.” That is a complete order brief.</small></span><span class="acc-i"></span></summary>
+  <div class="acc-body">
+    <div class="prose"><p>Nobody on an electronics shop floor speaks in catalogue codes. The same television is “55 inch”, “smart TV”, “4K wala”, or “badi screen”. The same air conditioner is “1.5 ton”, “5 star”, “inverter AC”, or “split”. Redjinni’s order work is to hear those words as the products the shop stocks, keep the size stuck to the right item, and let the customer correct it in the same conversation.</p></div>
+    <div class="grid-2">
+      <div>
+        <h3 style="font-weight:800;margin-bottom:6px">What the customer says</h3>
+        <div class="quotes">
+          <div class="quote">“55 inch 4K smart TV, soundbar ke saath.”</div>
+          <div class="quote">“1.5 ton 5 star inverter AC. Installation chahiye. Ghar pe bhej dena.”</div>
+          <div class="quote">“Fridge hata do. 300 litre double door daal do.”</div>
+          <div class="quote">“Ek wireless earphone aur 20,000 mAh power bank badha dena.”</div>
+        </div>
+        <p style="color:var(--ink-2)">Short, messy, and normal. The agent does not ask the customer to restart in English or to spell a model number.</p>
+      </div>
+      <div>
+        <h3 style="font-weight:800;margin-bottom:6px">What the store receives</h3>
+        <div class="table-wrap">
+        <table class="t">
+          <thead><tr><th>Heard as</th><th>Billed as</th><th>Qty</th></tr></thead>
+          <tbody>
+            <tr><td>55 inch 4K</td><td>55 inch 4K smart TV</td><td>1</td></tr>
+            <tr><td>1.5 ton 5 star</td><td>1.5 ton 5 star split AC</td><td>1</td></tr>
+            <tr><td>soundbar</td><td>Soundbar</td><td>1</td></tr>
+            <tr><td>wireless earphone</td><td>Wireless earphones</td><td>1</td></tr>
+            <tr><td>power bank 20000</td><td>20,000 mAh power bank</td><td>1</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p style="color:var(--ink-2);font-size:.95rem">Store order · Confirmed on the call. A later line — “fridge hata do, 300 litre double door daal do” — replaces the refrigerator. The floor sees the last confirmed list.</p>
+      </div>
+    </div>
+    </div>
+</details>
+<details class="acc" id="sec-what-you-get">
+  <summary><span class="acc-n">06</span><span class="acc-t"><b>Inside one order</b><small>Every confirmed talk becomes an order the store can bill.</small></span><span class="acc-i"></span></summary>
+  <div class="acc-body"><p class="acc-lead">Redjinni’s order function covers the whole path from spoken list to something the electronics shop floor can pick, bill, and dispatch. It is not a transcript left in a notebook. The useful part is the structured order: lines, sizes, who it is for, and whether it leaves the shop with installation or waits for pickup.</p>
+    <div class="grid-3">
+      <div class="tile blue"><h3>Line items</h3><p>Each thing the customer asked for sits on its own line, tied to a product the store sells. A 55 inch TV does not get mixed into the soundbar line.</p></div>
+      <div class="tile blue"><h3>Size and capacity</h3><p>55 inch, 1.5 ton, 5 star, 300 litre, 8 kg, 1 piece. The number stays with the product it was spoken next to, including a later change.</p></div>
+      <div class="tile blue"><h3>Spoken corrections</h3><p>“1.5 ton nahi, 1 ton.” “Yeh hata do.” “Ek soundbar add karo.” The agent updates the same order and reads the new list.</p></div>
+      <div class="tile blue"><h3>Customer</h3><p>Name and phone, so the bill has a person on it. If they skip it, the agent asks before closing.</p></div>
+      <div class="tile blue"><h3>Delivery or installation</h3><p>“Ghar pe install karke bhej dena” and “store se le jayenge” are different orders. The address or the pickup note is part of the order, not a separate chat.</p></div>
+      <div class="tile blue"><h3>A read-back</h3><p>The agent confirms the basket out loud. The store bills the confirmed version, and the conversation is there if someone says the size was different.</p></div>
+    </div>
+    </div>
+</details>
+<details class="acc" id="sec-store-talk">
+  <summary><span class="acc-n">07</span><span class="acc-t"><b>Store language</b><small>It has to understand the floor, not a script.</small></span><span class="acc-i"></span></summary>
+  <div class="acc-body">
+    <div class="prose">
+      <p>A good order agent fails if it only understands polished sentences. Redjinni is meant for the mix electronic shops already use: Hindi, English, and the half-and-half line in between. The customer can stack products, interrupt with a change, and use the name they use for a television, an AC, or a pair of earphones.</p>
+      <p>You decide the selling names. If the floor says “badi screen”, that can point at the 55 inch television you stock. If you stock two 1.5 ton ACs, you teach both, and the agent asks which one when the size alone is not enough. It should not silently pick.</p>
+    </div>
+    <div class="callout">
+      <h3>A Saturday on the electronics shop floor</h3>
+      <p>The TV wall is in the middle of a 55 inch demo. A customer calls and says the whole house list in one go: 55 inch 4K smart TV, 1.5 ton 5 star AC, 300 litre double door fridge, and a soundbar.</p>
+      <p>Nobody on the floor can write and demonstrate at the same time. Redjinni takes the call, repeats four lines, and the customer adds “wireless earphone bhi”. The fifth line is added. The address is the same as the last delivery, so the agent confirms it instead of making them spell the lane again. Installation stays on the AC line.</p>
+      <p><b>When the demo ends, the order is already a list.</b> The store bills five lines. Nothing was reconstructed from memory.</p>
+    </div>
+    </div>
+</details>
+<details class="acc" id="sec-catalogue">
+  <summary><span class="acc-n">08</span><span class="acc-t"><b>The electronics shop</b><small>A full electronics floor, described the way customers already shop it.</small></span><span class="acc-i"></span></summary>
+  <div class="acc-body"><p class="acc-lead">An electronics shop is one floor with many counters. Televisions face the entrance. Air conditioners, refrigerators, and washing machines sit as large appliances. Mobiles and laptops are on the counters people stop at first. Audio, kitchen appliances, and accessories fill the space between. Customers rarely say a model code. They describe the product by size, capacity, brand, and what they want it to do. Redjinni takes that description and writes it as a shop order.</p>
+    <div class="grid-2">
+      <div class="tile"><h3>📺 Televisions</h3><p>Smart TVs from 32 inch to 75 inch and above, HD, 4K, and QLED. Customers say “badi screen”, “4K wala”, or “55 inch Android TV”, often with a soundbar in the same breath.</p></div>
+      <div class="tile"><h3>❄️ Air conditioners</h3><p>Split ACs in 1 ton, 1.5 ton, and 2 ton, 3 star and 5 star, inverter and non-inverter. The order has to keep the ton, the star rating, and whether installation is included.</p></div>
+      <div class="tile"><h3>🧊 Refrigerators</h3><p>Single door, double door, and side by side, spoken in litres. “300 litre double door” and “inverter fridge” are the lines the floor hears, not the catalogue title.</p></div>
+      <div class="tile"><h3>🫧 Washing machines</h3><p>Front load and top load, fully automatic and semi, in kilograms. A customer may change 7 kg to 8 kg before the order is confirmed.</p></div>
+      <div class="tile"><h3>📱 Mobiles &amp; tablets</h3><p>Phones and tablets by brand and storage. “128 GB wala”, “5G phone”, or a name said the way the customer remembers it, plus a cover or a screen guard on the same order.</p></div>
+      <div class="tile"><h3>💻 Laptops</h3><p>Laptops and monitors spoken by RAM, storage, and screen size. A bag, a mouse, or a keyboard is often added before the call ends.</p></div>
+      <div class="tile"><h3>🎧 Audio</h3><p>Wireless earphones, headphones, soundbars, and party speakers. Customers say “boAt wala”, “AirPods jaisa”, or “TV ke neeche wala soundbar”.</p></div>
+      <div class="tile"><h3>🍳 Kitchen &amp; home</h3><p>Microwaves, mixer grinders, induction cooktops, air fryers, vacuum cleaners, and irons. Capacity and piece count stay on the line they were spoken with.</p></div>
+    </div>
+    </div>
+</details>
+<details class="acc" id="sec-sides">
+  <summary><span class="acc-n">09</span><span class="acc-t"><b>Your side · Redjinni’s side</b><small>You keep the floor. Redjinni keeps the order.</small></span><span class="acc-i"></span></summary>
+  <div class="acc-body">
+    <div class="grid-2">
+      <div class="tile red"><h3>Your side</h3>
+        <ul class="ticks">
+          <li>Set the products, sizes, and prices the electronics shop floor really sells.</li>
+          <li>Stay on the TV demo, the appliance aisle, or the billing desk.</li>
+          <li>Open a confirmed order and bill exactly those lines.</li>
+          <li>Use the read-back when a customer says the size was different.</li>
+        </ul>
+      </div>
+      <div class="tile blue"><h3>Redjinni’s side — the talk is handled until it is an order</h3>
+        <ul class="ticks">
+          <li>Answers while the floor is busy.</li>
+          <li>Pulls products, sizes, and quantities out of ordinary store speech.</li>
+          <li>Accepts add, remove, and size changes before confirming.</li>
+          <li>Asks for name, phone, and delivery or installation when they were not said.</li>
+          <li>Leaves a line-by-line order instead of a loose note.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="table-wrap">
+    <table class="t">
+      <thead><tr><th>On the floor today</th><th>With the Redjinni order agent</th></tr></thead>
+      <tbody>
+        <tr><td>Missed call during a demo</td><td>The list is taken and confirmed without waiting for a free executive</td></tr>
+        <tr><td>A scribbled “TV 55”</td><td>55 inch 4K smart TV and a soundbar on separate lines</td></tr>
+        <tr><td>Customer must call back to change the ton</td><td>“1 ton kar do” updates the open order and is read back</td></tr>
+        <tr><td>Installation address remembered by one person</td><td>Delivery or installation is written on the same order</td></tr>
+      </tbody>
+    </table>
+    </div>
+    </div>
+</details>
+<details class="acc" id="sec-pricing">
+  <summary><span class="acc-n">10</span><span class="acc-t"><b>The pack</b><small>Half the listed price. The full order agent.</small></span><span class="acc-i"></span></summary>
+  <div class="acc-body"><p class="acc-lead">This pack is for an electronics shop that wants Redjinni taking spoken orders — the 55 inch TV and 1.5 ton AC kind of list — and turning them into something the floor can bill. The listed price is ₹19,999. You pay ₹9,999 plus GST. That is 50% off.</p>
+    <div class="price-grid">
+      <div>
+        <div class="price-card">
+          <span class="tag-off">50% off</span>
+          <h3>Redjinni order pack</h3>
+          <p class="sub">Order agent · 400 minutes</p>
+          <div><span class="strike" style="font-size:1.1rem">₹19,999</span></div>
+          <div class="big">₹9,999 <small>+ GST</small></div>
+          <ul class="ticks">
+            <li>Spoken order taking for an electronics shop catalogue</li>
+            <li>Everyday names such as 55 inch TV, 1.5 ton AC, and front load</li>
+            <li>Inch, ton, litre, star rating, colour, and piece</li>
+            <li>Add, remove, and quantity change in the same talk</li>
+            <li>Read-back before the order is confirmed</li>
+            <li>Customer, phone, and delivery or pickup on the order</li>
+            <li>A line-by-line list the store bills from</li>
+          </ul>
+          <p style="color:#a9b4d0;font-size:.9rem">One-time pack price. GST is extra on ₹9,999.</p>
+        </div>
+        <div style="margin-top:28px">
+          <span class="eyebrow">Minutes</span>
+          <h3 style="font-size:1.5rem;font-weight:800;margin:8px 0">400 minutes on this pack.</h3>
+          <p style="color:var(--ink-2)">The pack includes 400 minutes of talk time for order conversations. A short electronics order — one television, a confirmation, a name, an address — uses a small part of a minute. A full appliance list, with size changes and installation, uses more.</p>
+          <div class="min-box">
+            <div><b>400</b><span>Minutes that come with the ₹9,999 + GST pack.</span></div>
+            <div><b>400</b><span>Minutes only. That is the talk time on this pack.</span></div>
+            <div><b>400</b><span>Minutes in total for taking, correcting, and confirming orders.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <form class="buy" id="buyForm" novalidate>
+        <div id="formBody">
+          <h3>Get the pack</h3>
+          <p class="hint">Choose an available coupon, then apply it.</p>
+          <div class="f-grid">
+            <div class="f full"><label>Store name</label><input name="store" required></div>
+            <div class="f"><label>Your name</label><input name="name" required></div>
+            <div class="f"><label>Mobile</label><input name="mobile" type="tel" required></div>
+            <div class="f"><label>Email</label><input name="email" type="email" required></div>
+            <div class="f"><label>City</label><input name="city" required></div>
+            <div class="f full"><label>Password</label><input name="password" type="password" required minlength="6"></div>
+          </div>
+          <div class="coupons">
+            <div class="lbl"><span>Available coupons</span><a onclick="document.getElementById('allCoupons').toggleAttribute('hidden')">View all coupons</a></div>
+            <div class="coupon"><div><b>WELCOME 999</b><br><span>Brings the price to ₹999 + GST</span></div><button type="button" data-code="WELCOME 999">Use</button></div>
+            <div id="allCoupons" hidden><p style="font-size:.85rem;color:var(--muted)">More coupons will show here when they are available.</p></div>
+          </div>
+          <div class="apply">
+            <input id="couponInput" placeholder="Coupon code">
+            <button type="button" id="applyBtn">Apply</button>
+          </div>
+          <div class="msg-line" id="couponMsg"></div>
+          <div class="total"><span style="font-weight:700">Pack price</span><span><s id="oldPrice" hidden>₹9,999</s><b id="finalPrice">₹9,999</b> <small style="color:var(--muted);font-weight:600">+ GST</small></span></div>
+          <button class="btn btn-red" type="submit">Buy now</button>
+          <p class="or">Or write directly to <a href="mailto:contact@redjinni.com">contact@redjinni.com</a></p>
+        </div>
+        <div class="success" id="success">
+          <div class="ok"><i><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></i>Thank you!</div>
+          <p style="color:var(--ink-2)">Your request for the Redjinni order pack has been received. Our team will contact you shortly.</p>
+        </div>
+      </form>
+    </div>
+    </div>
+</details>
+<details class="acc" id="sec-faq">
+  <summary><span class="acc-n">11</span><span class="acc-t"><b>Questions</b><small>Before you put it on the electronics shop floor</small></span><span class="acc-i"></span></summary>
+  <div class="acc-body">
+    <div class="faq">
+      <details open><summary>What does the customer actually have to say?</summary><p>The products and the sizes, in normal store words. “55 inch smart TV, 1.5 ton 5 star AC” is enough to start. Redjinni asks for anything still missing — usually the name, phone, and whether it is delivery with installation or store pickup — then reads the full order back.</p></details>
+      <details><summary>What if they use the wrong spelling or a local name?</summary><p>You decide the selling names. If the floor says “badi screen”, that can point at the 55 inch television you stock. When a name could mean two products, the agent asks which one instead of silently picking.</p></details>
+      <details><summary>Can they change the order after saying it?</summary><p>Yes. “1.5 ton nahi, 1 ton.” “Yeh hata do.” “Ek soundbar add karo.” The agent updates the same open order and reads the new list back before confirming.</p></details>
+      <details><summary>What is written on the finished order?</summary><p>Each line has a product, a size, and a quantity, plus the customer’s name and phone and whether it is delivery with installation or store pickup. The talk stays attached, so a dispute can be checked against what was confirmed.</p></details>
+      <details><summary>Is ₹9,999 the full price?</summary><p>₹9,999 is the one-time pack price, plus GST. It is listed at ₹19,999 — 50% off.</p></details>
+      <details><summary>What are the minutes for?</summary><p>The pack includes 400 minutes of talk time for order conversations — new lists, corrections, and read-backs. A short electronics order uses a small part of a minute; a full appliance list with size changes and installation uses more.</p></details>
+      <details><summary>Does my staff have to sit on every call?</summary><p>No. Redjinni answers while the floor is busy and handles the talk until it is an order. Your staff open the confirmed order and bill exactly those lines.</p></details>
+    </div>
+    </div>
+</details>
+    </div>
+    <div class="band" style="margin-top:50px">
+      <div><h2>Put Redjinni on the orders electronic shops already hear.</h2><p>₹9,999 + GST — 50% off ₹19,999 — with 400 minutes.</p></div>
+      <div class="band-actions">
+        <a href="https://richasales.com/login?tab=login" class="btn btn-ghost">Login</a>
+        <a href="https://richasales.com/redjinni.html#enquire" class="btn">Signup</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#top" class="brand" aria-label="Redjinni"><span class="logo-frame"><img src="redjinni_logo.png" alt="Redjinni"></span></a>
+        <p style="margin-top:10px;max-width:320px">The customer names the product. Redjinni writes the order.</p>
+      </div>
+      <div>
+        <b style="color:#fff">Pages</b>
+         <a href="how-it-works.html">How it works</a>
+      </div>
+      <div>
+        <b style="color:#fff">Contact</b>
+        <a href="mailto:contact@redjinni.com">contact@redjinni.com</a>
+        <a href="mailto:support@redjinni.com">support@redjinni.com</a>
+        <a href="https://redjinni.com">redjinni.com</a>
+      </div>
+    </div>
+    <p class="copy">© 2014 Redjinni Private Limited</p>
+  </div>
+</footer>
+
+<script>
+/* ---------- accordion ---------- */
+function openSec(key,scroll=true){
+  const d=document.getElementById('sec-'+key); if(!d) return;
+  d.open=true; if(scroll) setTimeout(()=>d.scrollIntoView({behavior:'smooth',block:'start'}),30);
+}
+document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>{
+  document.getElementById('navLinks').classList.remove('open');
+  const burger=document.querySelector('.burger'); if(burger) burger.setAttribute('aria-expanded','false');
+}));
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-open]'); if(!a) return;
+  e.preventDefault(); openSec(a.dataset.open);
+  document.getElementById('navLinks').classList.remove('open');
+  const burger=document.querySelector('.burger'); if(burger) burger.setAttribute('aria-expanded','false');
+  history.replaceState(null,'','#sec-'+a.dataset.open);
+});
+if(location.hash.startsWith('#sec-')) openSec(location.hash.slice(5));
+/* ---------- video controls ---------- */
+const vid=document.getElementById('heroVideo'), vPlay=document.getElementById('vPlay');
+const ICON_PAUSE='<svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+const ICON_PLAY='<svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>';
+vPlay.onclick=()=>{vid.paused?vid.play():vid.pause()};
+vid.onplay=()=>vPlay.innerHTML=ICON_PAUSE; vid.onpause=()=>vPlay.innerHTML=ICON_PLAY;
+document.getElementById('vFull').onclick=()=>{(vid.requestFullscreen||vid.webkitEnterFullscreen||function(){}).call(vid)};
+
+/* ---------- chat reveal when its section opens ---------- */
+const chatSec=document.getElementById('sec-sample');
+chatSec.addEventListener('toggle',()=>{
+  const msgs=chatSec.querySelectorAll('.msg');
+  msgs.forEach(m=>m.classList.remove('in'));
+  if(chatSec.open) msgs.forEach((m,i)=>setTimeout(()=>m.classList.add('in'),200+i*800));
+});
+/* ---------- coupon ---------- */
+const COUPONS={'WELCOME999':{price:'₹999',label:'WELCOME 999 applied — price is now ₹999 + GST.'}};
+const inp=document.getElementById('couponInput'), msg=document.getElementById('couponMsg');
+function applyCoupon(){
+  const c=COUPONS[inp.value.replace(/\s+/g,'').toUpperCase()];
+  const fp=document.getElementById('finalPrice'), op=document.getElementById('oldPrice');
+  if(c){fp.textContent=c.price;op.hidden=false;msg.textContent=c.label;msg.className='msg-line good'}
+  else{fp.textContent='₹9,999';op.hidden=true;msg.textContent=inp.value?'This coupon code is not valid.':'Enter a coupon code.';msg.className='msg-line bad'}
+}
+document.getElementById('applyBtn').onclick=applyCoupon;
+document.querySelectorAll('.coupon button').forEach(b=>b.onclick=()=>{inp.value=b.dataset.code;applyCoupon()});
+
+/* ---------- form (connect to your backend / payment gateway here) ---------- */
+document.getElementById('buyForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=e.target; let ok=true;
+  f.querySelectorAll('input[required]').forEach(i=>{const bad=!i.checkValidity();i.style.borderColor=bad?'var(--red)':'';if(bad)ok=false});
+  if(!ok) return;
+  // TODO: send the data to your server / payment page, e.g.
+  // fetch('/api/buy',{method:'POST',body:new FormData(f)})
+  document.getElementById('formBody').style.display='none';
+  document.getElementById('success').style.display='block';
+});
+
+</script>
+</body>
+</html>
